@@ -25,7 +25,7 @@ Finally, OctoAcme closes the loop through **Retrospectives & Continuous Improvem
 ## Process Documents (docs/)
 
 | Document | Purpose |
-|----------|---------|
+|----------|----------|
 | [octoacme-project-management-overview.md](octoacme-project-management-overview.md) | High-level introduction to OctoAcme's approach, roles, and key artifacts |
 | [octoacme-project-initiation.md](octoacme-project-initiation.md) | Initial steps to validate, authorize, and align stakeholders on new work |
 | [octoacme-project-planning.md](octoacme-project-planning.md) | Turn approved initiatives into actionable plans and prioritized backlogs |
